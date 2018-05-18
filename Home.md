@@ -8,4 +8,4 @@ This test is written in Python and performs the following basic email actions:
 - delete email
 - move email to a new folder/label
 
-Code Structure
+[Code Structure](https://github.com/stephc3105/Python-GmailActions/wiki/Code-Structure)
